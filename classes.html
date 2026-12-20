@@ -17,6 +17,27 @@
   gtag('js', new Date());
   gtag('config', 'G-8ZV16WVBXV');
 </script>
+<style>
+  main.compact .hero{padding:32px 0 8px;}
+  main.compact .hero h1{margin-bottom:.25em;}
+  main.compact .hero .lede{margin-bottom:.6em;}
+  main.compact section.band{padding:36px 0;}
+  main.compact .section-head{margin-bottom:1.3em;}
+  main.compact .section-head h2{margin-bottom:.25em;}
+  main.compact .card,main.compact .offer-card{padding:22px;}
+  main.compact .grid{gap:20px;}
+  main.compact .offer-card{gap:8px;}
+  main.compact .offer-card p,main.compact .card p{margin-bottom:.6em;}
+  main.compact ul.tight{margin:0;padding-left:1.1em;}
+  main.compact ul.tight li{margin-bottom:.45em;}
+  main.compact form.contact-form{gap:10px;}
+  main.compact .field{gap:4px;}
+  main.compact .field input,main.compact .field select,main.compact .field textarea{padding:9px 12px;}
+  main.compact .field textarea{min-height:64px;}
+  .class-img{margin:-22px -22px 10px;height:150px;overflow:hidden;border-radius:var(--radius) var(--radius) 0 0;background:var(--cream-deep);}
+  .class-img img{width:100%;height:100%;object-fit:cover;display:block;}
+  .address-line{margin:0;font-size:1rem;color:var(--espresso);}
+</style>
 </head>
 <body>
 
@@ -43,26 +64,16 @@
 </div>
 
 <!-- Placeholder content: fill every [BRACKETED] item and swap each disabled button for a Stripe link.
-     Remove the noindex meta tag in <head> when the details are real, so search engines can list this page.
-     Duplicate an offer-card block for each additional class. -->
-<main>
-  <section class="hero" style="padding-bottom:20px;">
-    <div class="wrap" style="grid-template-columns:1fr;max-width:760px;">
+     Photos: add images/class-crafts.jpg and images/class-parenting.jpg and they appear automatically.
+     Remove the noindex meta tag in <head> when the details are real. Duplicate an offer-card for each class. -->
+<main class="compact">
+  <section class="hero">
+    <div class="wrap" style="grid-template-columns:1fr;max-width:820px;">
       <div>
         <span class="eyebrow">In-person &middot; Montclair, NJ</span>
         <h1>Classes at Paranneting</h1>
-        <p class="lede">Hands-on craft sessions and practical parenting classes, led by Anne in our Montclair space. Pick a class below and register online.</p>
-      </div>
-    </div>
-  </section>
-
-
-  <section class="band band-cream">
-    <div class="wrap" style="max-width:820px;">
-      <div class="section-head" style="margin-bottom:20px;">
-        <span class="eyebrow">Where</span>
-        <h2>Find us</h2>
-        <p><strong>180 Cooper Avenue, Office B, Montclair, NJ 07043</strong><br>[Parking and entrance notes]</p>
+        <p class="lede">Hands-on craft sessions and practical parenting classes, led by Anne. Pick a class and register online.</p>
+        <p class="address-line"><strong>180 Cooper Avenue, Office B, Montclair, NJ 07043</strong> &middot; [Parking and entrance notes]</p>
       </div>
     </div>
   </section>
@@ -70,12 +81,12 @@
   <section class="band band-blush">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">Upcoming classes</span>
         <h2>Register for a class</h2>
         <p>Each class is booked and paid for separately. Spots are limited.</p>
       </div>
-      <div class="grid grid-2">
+      <div class="grid grid-2" style="max-width:900px;margin:0 auto;">
         <div class="offer-card">
+          <div class="class-img"><img src="images/class-crafts.jpg" alt="Children doing a craft activity together" loading="lazy" onerror="this.parentNode.style.display='none'"></div>
           <span class="eyebrow">Craft session</span>
           <h3>[Class name]</h3>
           <p>[One or two sentences on what kids will make and learn.]</p>
@@ -83,16 +94,17 @@
             <span class="offer-price">$26</span>
             <span class="offer-duration">per child</span>
           </div>
-          <ul>
+          <ul class="tight">
             <li>[Day, date, and time]</li>
             <li>[Ages]</li>
             <li>[Number of spots]</li>
             <li>[What's included / what to bring]</li>
           </ul>
           <!-- When this class is ready, replace the span below with: <a class="btn btn-primary" href="STRIPE_LINK" target="_blank" rel="noopener">Register</a> -->
-          <span class="btn btn-primary" aria-disabled="true" style="opacity:.55;cursor:not-allowed;">Registration opening soon</span>
+          <span class="btn btn-primary" aria-disabled="true" style="opacity:.55;cursor:not-allowed;margin-top:8px;">Registration opening soon</span>
         </div>
         <div class="offer-card">
+          <div class="class-img"><img src="images/class-parenting.jpg" alt="Parents attending a class together" loading="lazy" onerror="this.parentNode.style.display='none'"></div>
           <span class="eyebrow">Parenting class</span>
           <h3>[Class name]</h3>
           <p>[One or two sentences on the topic and who it's for.]</p>
@@ -100,41 +112,36 @@
             <span class="offer-price">[$ price]</span>
             <span class="offer-duration">[per person / per family]</span>
           </div>
-          <ul>
+          <ul class="tight">
             <li>[Day, date, and time]</li>
             <li>[Audience, such as parents of toddlers]</li>
             <li>[Number of spots]</li>
             <li>[What's included]</li>
           </ul>
           <!-- When this class is ready, replace the span below with: <a class="btn btn-primary" href="STRIPE_LINK" target="_blank" rel="noopener">Register</a> -->
-          <span class="btn btn-primary" aria-disabled="true" style="opacity:.55;cursor:not-allowed;">Registration opening soon</span>
+          <span class="btn btn-primary" aria-disabled="true" style="opacity:.55;cursor:not-allowed;margin-top:8px;">Registration opening soon</span>
         </div>
       </div>
     </div>
   </section>
 
   <section class="band band-cream">
-    <div class="wrap" style="max-width:820px;">
-      <div class="section-head" style="margin-bottom:20px;">
-        <span class="eyebrow">Good to know</span>
-        <h2>Before you register</h2>
-      </div>
-      <ul>
-        <li><strong>Parent presence:</strong> [Does a parent or caregiver stay for crafts, or is it drop-off?]</li>
-        <li><strong>Cancellations and refunds:</strong> [Your policy in a sentence or two.]</li>
-        <li><strong>Waiver:</strong> [If your insurance requires one, say how families sign it.]</li>
-        <li><strong>Questions:</strong> <a href="contact.html">Send us a message</a>.</li>
-        <li><strong>Need space for your own event?</strong> <a href="rent-the-space.html">See renting our space</a>.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band band-blush">
-    <div class="wrap" style="max-width:820px;">
-      <div class="card">
-        <h3>Can't make these dates?</h3>
-        <p>Join the interest list and we'll tell you first when new classes are added.</p>
-        <form class="contact-form" action="https://formspree.io/f/xeaqngdr" method="POST" data-success="You're on the list! We'll email you when new classes are added.">
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:start;max-width:900px;margin:0 auto;">
+        <div>
+          <h3>Before you register</h3>
+          <ul class="tight">
+            <li><strong>Parent presence:</strong> [Does a parent stay for crafts, or is it drop-off?]</li>
+            <li><strong>Cancellations and refunds:</strong> [Your policy in a sentence or two.]</li>
+            <li><strong>Waiver:</strong> [If required, how families sign it.]</li>
+            <li><strong>Questions?</strong> <a href="contact.html">Send us a message</a>.</li>
+            <li><strong>Need space for your own event?</strong> <a href="rent-the-space.html">See renting our space</a>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Can't make these dates?</h3>
+          <p>Join the list and we'll tell you first when new classes are added.</p>
+          <form class="contact-form" action="https://formspree.io/f/xeaqngdr" method="POST" data-success="You're on the list! We'll email you when new classes are added.">
           <input type="hidden" name="_subject" value="New in-person class interest list signup">
           <input type="hidden" name="form_type" value="In-person class interest list">
           <div class="field">
@@ -159,12 +166,13 @@
           </div>
           <div class="field">
             <label for="ip-want">What would you most want to see? (optional)</label>
-            <textarea id="ip-want" name="most_want_to_see"></textarea>
+            <textarea id="ip-want" name="most_want_to_see" rows="2"></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Join the list</button>
           <p class="form-status form-note" role="status"></p>
-          <p class="form-note" style="font-size:0.85rem;">We'll only use your email to tell you about Paranneting classes. No spam.</p>
+          <p class="form-note" style="font-size:0.85rem;margin:0;">We'll only use your email to tell you about Paranneting classes. No spam.</p>
         </form>
+        </div>
       </div>
     </div>
   </section>
