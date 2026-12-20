@@ -17,6 +17,25 @@
   gtag('js', new Date());
   gtag('config', 'G-8ZV16WVBXV');
 </script>
+<style>
+  main.compact .hero{padding:32px 0 8px;}
+  main.compact .hero h1{margin-bottom:.25em;}
+  main.compact .hero .lede{margin-bottom:.6em;}
+  main.compact section.band{padding:36px 0;}
+  main.compact .section-head{margin-bottom:1.3em;}
+  main.compact .section-head h2{margin-bottom:.25em;}
+  main.compact .card,main.compact .offer-card{padding:22px;}
+  main.compact .grid{gap:20px;}
+  main.compact .offer-card{gap:8px;}
+  main.compact .offer-card p,main.compact .card p{margin-bottom:.6em;}
+  main.compact ul.tight{margin:0;padding-left:1.1em;}
+  main.compact ul.tight li{margin-bottom:.45em;}
+  main.compact form.contact-form{gap:10px;}
+  main.compact .field{gap:4px;}
+  main.compact .field input,main.compact .field select,main.compact .field textarea{padding:9px 12px;}
+  main.compact .field textarea{min-height:64px;}
+  .address-line{margin:0;font-size:1rem;color:var(--espresso);}
+</style>
 </head>
 <body>
 
@@ -44,42 +63,46 @@
 
 <!-- Placeholder content: fill every [BRACKETED] item.
      Remove the noindex meta tag in <head> when the details are real. -->
-<main>
-  <section class="hero" style="padding-bottom:20px;">
-    <div class="wrap" style="grid-template-columns:1fr;max-width:760px;">
+<main class="compact">
+  <section class="hero">
+    <div class="wrap" style="grid-template-columns:1fr;max-width:820px;">
       <div>
         <span class="eyebrow">Space rental &middot; Montclair, NJ</span>
         <h1>Rent our Montclair space</h1>
         <p class="lede">[One sentence on who the space suits, such as classes, workshops, small groups, or sessions.]</p>
+        <p class="address-line"><strong>180 Cooper Avenue, Office B, Montclair, NJ 07043</strong></p>
       </div>
     </div>
   </section>
 
-
   <section class="band band-cream">
-    <div class="wrap" style="max-width:820px;">
-      <div class="section-head" style="margin-bottom:20px;">
-        <span class="eyebrow">The space</span>
-        <h2>180 Cooper Avenue, Office B</h2>
-        <p>Montclair, NJ 07043</p>
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:start;max-width:900px;margin:0 auto;">
+        <div>
+          <h3>The space</h3>
+          <ul class="tight">
+            <li>[Size and layout]</li>
+            <li>[Furniture and equipment included]</li>
+            <li>[Parking and access]</li>
+            <li>[Availability: days and hours]</li>
+          </ul>
+        </div>
+        <div>
+          <h3>House rules</h3>
+          <ul class="tight">
+            <li>[Insurance or certificate requirements]</li>
+            <li>[Cancellation policy]</li>
+            <li>[Cleanup and use rules]</li>
+          </ul>
+        </div>
       </div>
-      <ul>
-        <li>[Size and layout]</li>
-        <li>[Furniture and equipment included]</li>
-        <li>[Parking and access]</li>
-        <li>[Anything renters should know]</li>
-      </ul>
     </div>
   </section>
 
   <section class="band band-blush">
     <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Availability and rates</span>
-        <h2>Simple, flexible booking</h2>
-        <p>[Days and hours the space is available to renters.]</p>
-      </div>
-      <div class="grid grid-3">
+      <div class="section-head"><h2>Rates</h2></div>
+      <div class="grid grid-3" style="max-width:900px;margin:0 auto;">
         <div class="offer-card">
           <h3>[Option name]</h3>
           <div class="offer-head">
@@ -109,21 +132,7 @@
   </section>
 
   <section class="band band-cream">
-    <div class="wrap" style="max-width:820px;">
-      <div class="section-head" style="margin-bottom:20px;">
-        <span class="eyebrow">House rules</span>
-        <h2>What renters should know</h2>
-      </div>
-      <ul>
-        <li>[Insurance or certificate requirements for renters]</li>
-        <li>[Cancellation policy]</li>
-        <li>[Cleanup and use rules]</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band band-blush">
-    <div class="wrap" style="max-width:820px;">
+    <div class="wrap" style="max-width:640px;">
       <div class="card">
         <h3>Ask about booking</h3>
         <p>Tell us what you have in mind and we'll reply with availability.</p>
@@ -152,7 +161,7 @@
           </div>
           <div class="field">
             <label for="sr-msg">Anything else?</label>
-            <textarea id="sr-msg" name="message"></textarea>
+            <textarea id="sr-msg" name="message" rows="2"></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Send inquiry</button>
           <p class="form-status form-note" role="status"></p>
