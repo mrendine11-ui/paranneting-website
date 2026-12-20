@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact | Paranneting</title>
 <meta name="description" content="Get in touch with Paranneting, ask a question, or book a free consult.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact | Paranneting">
+<meta property="og:description" content="Get in touch with Paranneting, ask a question, or book a free consult.">
+<meta property="og:url" content="https://paranneting.com/contact.html">
+<meta property="og:image" content="https://paranneting.com/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contact | Paranneting">
+<meta name="twitter:description" content="Get in touch with Paranneting, ask a question, or book a free consult.">
+<meta name="twitter:image" content="https://paranneting.com/images/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -28,6 +39,7 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="services.html">Services</a></li>
+        <li><a href="classes.html">Classes</a></li>
         <li><a href="collaborate.html">Collaborate</a></li>
         <li><a href="partners.html">Partners</a></li>
         <li><a href="blog.html">Blog</a></li>
@@ -54,6 +66,7 @@
       <div>
         <h2>Send a message</h2>
         <form class="contact-form" action="https://formspree.io/f/xeaqngdr" method="POST">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="_subject" value="New message from Paranneting contact form">
           <div class="field">
             <label for="name">Name</label>
@@ -78,11 +91,12 @@
           </div>
           <button type="submit" class="btn btn-primary">Send message</button>
           <p class="form-status form-note" role="status"></p>
+          <p class="form-note" style="font-size:0.85rem;margin:0;">See our <a href="privacy.html">Privacy Policy</a>.</p>
         </form>
       </div>
       <div>
         <h2>Prefer to talk?</h2>
-        <p>Book a free 20-minute consult and we'll find time that works for your family's schedule.</p>
+        <p>Book a free 15-minute consult and we'll find time that works for your family's schedule.</p>
         <a class="btn btn-ghost" href="https://buymeacoffee.com/paranneting/extras" target="_blank" rel="noopener">Book a Free Consult</a>
 
         <h3 class="mt-lg">Follow along</h3>
@@ -115,6 +129,8 @@
         <li><a href="services.html">Services</a></li>
         <li><a href="blog.html">Blog</a></li>
         <li><a href="collaborate.html">Collaborate</a></li>
+        <li><a href="classes.html">Classes</a></li>
+        <li><a href="partners.html">Partners</a></li>
       </ul>
     </div>
     <div>
@@ -126,7 +142,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span>&copy; <span id="year"></span> Paranneting. All rights reserved.</span>
+    <span>&copy; <span id="year"></span> Paranneting. All rights reserved. &middot; <a href="privacy.html">Privacy Policy</a></span>
     <span>Made with care, one family at a time.</span>
   </div>
 </footer>
